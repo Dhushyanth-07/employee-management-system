@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | EmployeeHub</title>
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/analytics.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-users"></i>
+
+            <span>EmployeeHub</span>
+
+        </div>
+
+        <ul>
+
+            <li class="active">
+
+                <i class="fa-solid fa-chart-pie"></i>
+
+                Dashboard
+
+            </li>
+
+            <li onclick="location.href='employees.html'">
+
+                <i class="fa-solid fa-user-group"></i>
+
+                Employees
+
+            </li>
+
+            <li onclick="location.href='add-employee.html'">
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                Add Employee
+
+            </li>
+            <li onclick="location.href='analytics.html'">
+                <i class="fa-solid fa-chart-line"></i>
+                Analytics
+            </li>
+
+            <li onclick="location.href='settings.html'">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+
+            <h2>Dashboard</h2>
+
+            <div class="admin">
+
+                <i class="fa-solid fa-circle-user"></i>
+
+                Administrator
+
+            </div>
+
+        </header>
+
+        <!-- Cards -->
+
+        <section class="cards">
+
+            <div class="card">
+
+                <h3>Total Employees</h3>
+
+                <h1 id="totalEmployee">0</h1>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Departments</h3>
+
+                <h1 id="departmentCount">0</h1>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Average Salary</h3>
+
+                <h1 id="averageSalary">₹0</h1>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Highest Salary</h3>
+
+                <h1 id="highestSalary">₹0</h1>
+
+            </div>
+
+        </section>
+
+        <!-- Analytics -->
+
+        <section class="analytics-grid">
+
+            <div class="chart-card">
+
+                <h3>Department Distribution</h3>
+
+                <canvas id="departmentChart"></canvas>
+
+            </div>
+
+            <div class="top-paid">
+
+                <h3>Top Paid Employees</h3>
+
+                <div id="topPaidList"></div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

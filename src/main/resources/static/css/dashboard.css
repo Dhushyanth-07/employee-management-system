@@ -1,0 +1,355 @@
+/* ===============================
+   DASHBOARD CARDS
+================================== */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+    margin-bottom:35px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.06);
+
+    transition:.3s;
+
+    border:1px solid #EEF2F7;
+
+}
+
+.card:hover{
+
+    transform:translateY(-6px) scale(1.02);
+
+    box-shadow:0 15px 35px rgba(37,99,235,.15);
+
+}
+
+.card h3{
+
+    color:#64748B;
+
+    font-size:15px;
+
+    font-weight:500;
+
+    margin-bottom:18px;
+
+}
+
+.card h1{
+
+    font-size:34px;
+
+    color:#2563EB;
+
+    font-weight:700;
+
+}
+
+
+
+/* ===============================
+   TABLE SECTION
+================================== */
+
+.table-section{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.06);
+
+}
+
+
+
+/* ===============================
+   SEARCH BAR
+================================== */
+
+.table-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.table-header input{
+
+    width:320px;
+
+}
+
+
+
+/* ===============================
+   TABLE
+================================== */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+thead{
+
+    background:#F8FAFC;
+
+}
+
+thead th{
+
+    padding:18px;
+
+    text-align:left;
+
+    color:#475569;
+
+    font-size:14px;
+
+    border-bottom:2px solid #E2E8F0;
+
+}
+
+tbody td{
+
+    padding:18px;
+
+    border-bottom:1px solid #E2E8F0;
+
+    font-size:15px;
+
+    color:#334155;
+
+}
+
+tbody tr{
+
+    transition:.25s;
+
+}
+
+tbody tr{
+
+    transition:.25s;
+
+}
+
+tbody tr:hover{
+
+    background:#F1F5F9;
+
+    transform:scale(1.003);
+
+}
+
+
+/* ===============================
+   ACTION BUTTONS
+================================== */
+
+.action-buttons{
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+.edit-btn{
+
+    background:#2563EB;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 16px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.edit-btn:hover{
+
+    background:#1D4ED8;
+
+}
+
+.delete-btn{
+
+    background:#DC2626;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 16px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.delete-btn:hover{
+
+    background:#B91C1C;
+
+}
+
+
+
+/* ===============================
+   STATUS BADGE
+================================== */
+
+.badge{
+
+    display:inline-block;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+
+
+/* ===============================
+   EMPTY TABLE
+================================== */
+
+.empty{
+
+    text-align:center;
+
+    padding:45px;
+
+    color:#94A3B8;
+
+    font-size:18px;
+
+}
+/* =================================
+    SEARCH BOX
+================================= */
+
+.table-header input{
+
+    transition:.30s;
+
+}
+
+.table-header input:focus{
+
+    width:420px;
+
+    box-shadow:0 0 0 4px rgba(37,99,235,.15);
+
+}
+
+
+
+/* =================================
+    BUTTON
+================================= */
+
+.primary-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+.primary-btn:hover{
+
+    transform:translateY(-2px);
+
+}
+
+
+
+/* =================================
+    ICON BUTTONS
+================================= */
+
+.edit-btn i,
+
+.delete-btn i{
+
+    pointer-events:none;
+
+}
+
+
+
+/* =================================
+    TABLE
+================================= */
+
+tbody tr{
+
+    cursor:pointer;
+
+}
+
+
+
+/* =================================
+    CARD NUMBER
+================================= */
+
+.card h1{
+
+    transition:.30s;
+
+}
+
+.card:hover h1{
+
+    color:#1D4ED8;
+
+}

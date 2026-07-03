@@ -1,0 +1,469 @@
+/* ===========================
+   Google Font
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600&display=swap');
+
+
+/* ===========================
+   Reset
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* ===========================
+   Variables
+=========================== */
+
+:root{
+
+    --primary:#2563EB;
+
+    --primary-hover:#1D4ED8;
+
+    --background:#F4F7FC;
+
+    --white:#FFFFFF;
+
+    --text:#1E293B;
+
+    --text-light:#64748B;
+
+    --border:#E2E8F0;
+
+    --success:#16A34A;
+
+    --danger:#DC2626;
+
+    --sidebar:#0F172A;
+
+    --sidebar-hover:#1E293B;
+
+    --shadow:0 4px 12px rgba(0,0,0,.08);
+
+}
+
+
+/* ===========================
+   Body
+=========================== */
+
+body{
+
+    font-family:'Inter',sans-serif;
+
+    background:var(--background);
+
+    color:var(--text);
+
+}
+
+
+/* ===========================
+   Main Layout
+=========================== */
+
+.container{
+
+    display:flex;
+
+    min-height:100vh;
+
+}
+
+
+/* ===========================
+   Sidebar
+=========================== */
+
+.sidebar{
+
+    width:260px;
+
+    background:var(--sidebar);
+
+    color:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    padding:25px 18px;
+
+    position:fixed;
+
+    left:0;
+
+    top:0;
+
+    bottom:0;
+
+}
+
+
+/* Logo */
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-size:23px;
+
+    font-weight:600;
+
+    margin-bottom:45px;
+
+    color:white;
+
+}
+
+
+.logo i{
+
+    font-size:28px;
+
+    color:#60A5FA;
+
+}
+
+
+/* Menu */
+
+.sidebar ul{
+
+    list-style:none;
+
+}
+
+
+.sidebar li{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:14px 18px;
+
+    margin-bottom:10px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    color:#CBD5E1;
+
+}
+
+
+.sidebar li:hover{
+
+    background:var(--sidebar-hover);
+
+    color:white;
+
+}
+
+
+.sidebar li.active{
+
+    background:#2563EB;
+
+    position:relative;
+
+}
+
+.sidebar i{
+
+    width:20px;
+
+}
+
+
+/* ===========================
+   Main Content
+=========================== */
+
+.main-content{
+
+    flex:1;
+
+    margin-left:260px;
+
+    padding:35px;
+
+}
+
+
+/* ===========================
+   Header
+=========================== */
+
+header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:35px;
+
+}
+
+
+header h2{
+
+    font-size:28px;
+
+    font-weight:600;
+
+}
+
+
+.admin{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    background:white;
+
+    padding:12px 18px;
+
+    border-radius:10px;
+
+    box-shadow:var(--shadow);
+
+    font-weight:500;
+    transition:.3s;
+    .admin:hover{
+
+        transform:translateY(-2px);
+
+    }
+
+}
+
+
+.admin i{
+
+    font-size:28px;
+
+    color:var(--primary);
+
+}
+
+
+/* ===========================
+   Inputs
+=========================== */
+
+input{
+
+    outline:none;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+    padding:12px 16px;
+
+    font-size:15px;
+
+    transition:.25s;
+
+}
+
+
+input:focus{
+
+    border-color:var(--primary);
+
+}
+
+
+/* ===========================
+   Buttons
+=========================== */
+
+button{
+
+    cursor:pointer;
+
+    border:none;
+
+    border-radius:8px;
+
+    transition:.25s;
+
+}
+
+
+.primary-btn{
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:12px 20px;
+
+}
+
+
+.primary-btn:hover{
+
+    background:var(--primary-hover);
+
+}
+
+
+/* ===========================
+   Links
+=========================== */
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+
+/* ===========================
+   Smooth Scroll
+=========================== */
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+/* ===========================
+   Scrollbar
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:9px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#EEF2F7;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#CBD5E1;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#94A3B8;
+
+}
+
+
+
+/* ===========================
+   Selection
+=========================== */
+
+::selection{
+
+    background:#2563EB;
+
+    color:white;
+
+}
+.sidebar li.active::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:-18px;
+
+    top:0;
+
+    width:5px;
+
+    height:100%;
+
+    background:white;
+
+    border-radius:10px;
+
+}
+/* ==========================
+Dark Theme
+========================== */
+
+body.dark{
+
+background:#0F172A;
+
+color:white;
+
+}
+
+body.dark .card,
+
+body.dark .table-section,
+
+body.dark .form-card,
+
+body.dark .chart-card,
+
+body.dark .top-paid,
+
+body.dark .setting-card,
+
+body.dark header,
+
+body.dark .admin{
+
+background:#1E293B;
+
+color:white;
+
+}
+
+body.dark table{
+
+color:white;
+
+}
+
+body.dark thead{
+
+background:#334155;
+
+}
+
+body.dark tbody tr:hover{
+
+background:#475569;
+
+}

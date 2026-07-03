@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Settings | EmployeeHub</title>
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/settings.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-users"></i>
+
+            <span>EmployeeHub</span>
+
+        </div>
+
+        <ul>
+
+            <li onclick="location.href='dashboard.html'">
+
+                <i class="fa-solid fa-table-columns"></i>
+
+                Dashboard
+
+            </li>
+
+            <li onclick="location.href='employees.html'">
+
+                <i class="fa-solid fa-user-group"></i>
+
+                Employees
+
+            </li>
+            <li onclick="location.href='add-employee.html'">
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                Add Employee
+
+            </li>
+            <li onclick="location.href='analytics.html'">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                Analytics
+
+            </li>
+
+            <li class="active">
+
+                <i class="fa-solid fa-gear"></i>
+
+                Settings
+
+            </li>
+
+
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main-content">
+
+        <header>
+
+            <h2>Settings</h2>
+
+        </header>
+
+        <div class="settings-container">
+
+            <div class="setting-card">
+
+                <h3>🌙 Dark Mode</h3>
+
+                <label class="switch">
+
+                    <input type="checkbox" id="darkMode">
+
+                    <span class="slider"></span>
+
+                </label>
+
+            </div>
+
+            <div class="setting-card">
+
+                <h3>👤 Admin Profile</h3>
+
+                <p>Name : Administrator</p>
+
+                <p>Email : admin@employeehub.com</p>
+
+            </div>
+
+            <div class="setting-card">
+
+                <h3>🏢 Company</h3>
+
+                <p>EmployeeHub Pvt Ltd</p>
+
+                <p>Version 1.0</p>
+
+            </div>
+
+            <div class="setting-card">
+
+                <h3>ℹ About</h3>
+
+                <p>
+
+                    Employee Management System
+
+                    built using
+
+                    Spring Boot,
+
+                    MySQL,
+
+                    HTML,
+
+                    CSS,
+
+                    JavaScript.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/settings.js"></script>
+
+</body>
+
+</html>

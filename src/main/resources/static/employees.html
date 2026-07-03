@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Employees | EmployeeHub</title>
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/employee.css">
+    <link rel="stylesheet" href="css/analytics.css">
+    <link rel="stylesheet" href="css/settings.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-users"></i>
+
+            <span>EmployeeHub</span>
+
+        </div>
+
+        <ul>
+
+            <li onclick="location.href='dashboard.html'">
+
+                <i class="fa-solid fa-chart-pie"></i>
+
+                Dashboard
+
+            </li>
+
+            <li class="active">
+
+                <i class="fa-solid fa-user-group"></i>
+
+                Employees
+
+            </li>
+
+            <li onclick="location.href='add-employee.html'">
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                Add Employee
+
+            </li>
+
+            <li onclick="location.href='analytics.html'">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                Analytics
+
+            </li>
+
+            <li onclick="location.href='settings.html'">
+
+                <i class="fa-solid fa-gear"></i>
+
+                Settings
+
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main-content">
+
+        <!-- Header -->
+
+        <header>
+
+            <div>
+
+                <h2>Employees</h2>
+
+                <p style="color:#64748B;margin-top:6px;">
+                    Manage employee records
+                </p>
+
+            </div>
+
+            <div class="admin">
+
+                <i class="fa-solid fa-circle-user"></i>
+
+                Administrator
+
+            </div>
+
+        </header>
+
+        <!-- Search -->
+
+        <section class="table-section">
+
+            <div class="table-header">
+
+                <input
+                        type="text"
+                        id="search"
+                        placeholder="🔍 Search employee by name">
+
+                <button
+                        class="primary-btn"
+                        onclick="location.href='add-employee.html'">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    Add Employee
+
+                </button>
+
+            </div>
+
+            <!-- Employee Table -->
+
+            <table>
+
+                <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Name</th>
+
+                    <th>Email</th>
+
+                    <th>Department</th>
+
+                    <th>Salary</th>
+
+                    <th>Status</th>
+
+                    <th>Actions</th>
+
+                </tr>
+
+                </thead>
+
+                <tbody id="employeeTable">
+
+                <!-- JavaScript will load data here -->
+
+                </tbody>
+
+            </table>
+
+            <!-- Pagination -->
+
+            <div class="pagination">
+
+                <button class="page-btn">
+
+                    <i class="fa-solid fa-angle-left"></i>
+
+                </button>
+
+                <button class="page-btn active-page">
+
+                    1
+
+                </button>
+
+                <button class="page-btn">
+
+                    2
+
+                </button>
+
+                <button class="page-btn">
+
+                    3
+
+                </button>
+
+                <button class="page-btn">
+
+                    <i class="fa-solid fa-angle-right"></i>
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<!-- Delete Modal -->
+
+<div id="deleteModal" class="modal">
+
+    <div class="modal-content">
+
+        <i class="fa-solid fa-circle-exclamation warning-icon"></i>
+
+        <h2>Delete Employee?</h2>
+
+        <p>This action cannot be undone.</p>
+
+        <div class="modal-buttons">
+
+            <button class="cancel-btn">
+
+                Cancel
+
+            </button>
+
+            <button class="confirm-delete">
+
+                Delete
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Toast -->
+
+<div id="toast">
+
+    Employee Deleted Successfully
+
+</div>
+
+<script src="js/api.js"></script>
+
+<script src="js/employee.js"></script>
+
+</body>
+
+</html>

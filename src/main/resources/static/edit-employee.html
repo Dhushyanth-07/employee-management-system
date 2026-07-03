@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Edit Employee | EmployeeHub</title>
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/form.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-users"></i>
+
+            <span>EmployeeHub</span>
+
+        </div>
+
+        <ul>
+
+            <li onclick="location.href='dashboard.html'">
+
+                <i class="fa-solid fa-chart-pie"></i>
+
+                Dashboard
+
+            </li>
+
+            <li onclick="location.href='employees.html'">
+
+                <i class="fa-solid fa-user-group"></i>
+
+                Employees
+
+            </li>
+
+            <li onclick="location.href='add-employee.html'">
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                Add Employee
+
+            </li>
+
+            <li class="active">
+
+                <i class="fa-solid fa-user-pen"></i>
+
+                Edit Employee
+
+            </li>
+            <li onclick="location.href='analytics.html'">
+                <i class="fa-solid fa-chart-line"></i>
+                Analytics
+            </li>
+
+            <li onclick="location.href='settings.html'">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main-content">
+
+        <header>
+
+            <div>
+
+                <h2>Edit Employee</h2>
+
+                <p style="color:#64748B;margin-top:6px;">
+
+                    Update employee information
+
+                </p>
+
+            </div>
+
+        </header>
+
+        <div class="form-card">
+
+            <form id="editEmployeeForm">
+
+                <!-- Hidden ID -->
+
+                <input
+                        type="hidden"
+                        id="employeeId">
+
+                <div class="form-group">
+
+                    <label>Employee Name</label>
+
+                    <input
+                            type="text"
+                            id="name"
+                            required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Email</label>
+
+                    <input
+                            type="email"
+                            id="email"
+                            required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Department</label>
+
+                    <select id="department">
+
+                        <option>IT</option>
+                        <option>HR</option>
+                        <option>Finance</option>
+                        <option>Sales</option>
+                        <option>Marketing</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Salary</label>
+
+                    <input
+                            type="number"
+                            id="salary"
+                            required>
+
+                </div>
+
+                <div class="buttons">
+
+                    <button
+                            type="button"
+                            class="cancel"
+                            onclick="location.href='employees.html'">
+
+                        Cancel
+
+                    </button>
+
+                    <button
+                            type="submit"
+                            class="save">
+
+                        <i class="fa-solid fa-floppy-disk"></i>
+
+                        Update Employee
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- Toast -->
+
+<div id="toast">
+
+    Employee Updated Successfully
+
+</div>
+
+<script src="js/editEmployee.js"></script>
+
+</body>
+
+</html>
